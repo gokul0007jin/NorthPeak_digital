@@ -1,0 +1,824 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="NorthPeak Digital — an elite digital consultancy for brands that demand the exceptional. Strategy, design, and growth at the highest level." />
+  <meta name="theme-color" content="#06060C" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="NorthPeak Digital — Excellence Without Compromise" />
+  <meta property="og:description" content="An elite digital consultancy for brands that demand the exceptional." />
+  <meta property="og:url" content="https://northpeakdigital.com" />
+  <title>NorthPeak Digital — Excellence Without Compromise</title>
+
+  <!-- Performance: preconnect to font origins -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+  <!-- Imperial Typography: Cormorant (editorial serif) + Inter (refined sans) -->
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500&family=Inter:wght@300;400;500;600&family=Cinzel:wght@400;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+  <!-- Skip to main content — keyboard accessibility -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- ============================================================
+       NAVIGATION
+  ============================================================ -->
+  <header class="site-header" role="banner" id="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+
+      <a href="#hero" class="nav__logo" aria-label="NorthPeak Digital — home">
+        <!-- Monogram / Crest mark -->
+        <span class="logo-crest" aria-hidden="true">
+          <svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <polygon points="18,3 33,31 3,31" fill="none" stroke="url(#crest-grad)" stroke-width="1.5" stroke-linejoin="round"/>
+            <line x1="18" y1="3" x2="18" y2="31" stroke="url(#crest-grad)" stroke-width="0.8" opacity="0.5"/>
+            <line x1="3" y1="31" x2="33" y2="31" stroke="url(#crest-grad)" stroke-width="0.8" opacity="0.3"/>
+            <defs>
+              <linearGradient id="crest-grad" x1="3" y1="3" x2="33" y2="31" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#E8CC7A"/>
+                <stop offset="100%" stop-color="#C9A84C"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </span>
+        <div class="logo-wordmark">
+          <span class="logo-name">NorthPeak</span>
+          <span class="logo-descriptor">Digital</span>
+        </div>
+      </a>
+
+      <button class="nav__toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="nav-menu">
+        <span class="hamburger" aria-hidden="true"></span>
+      </button>
+
+      <ul class="nav__menu" id="nav-menu" role="list">
+        <li><a href="#services" class="nav__link">Services</a></li>
+        <li><a href="#results" class="nav__link">Results</a></li>
+        <li><a href="#pricing" class="nav__link">Investment</a></li>
+        <li><a href="#contact" class="nav__link">Contact</a></li>
+        <li>
+          <a href="#contact" class="nav__cta btn btn--imperial btn--sm">
+            Begin Consultation
+          </a>
+        </li>
+      </ul>
+
+    </nav>
+  </header>
+
+  <main id="main-content">
+
+    <!-- ============================================================
+         HERO SECTION
+    ============================================================ -->
+    <section id="hero" class="hero" aria-labelledby="hero-heading">
+
+      <!-- Atmospheric background layers -->
+      <div class="hero__atmosphere" aria-hidden="true">
+        <div class="atm-vignette"></div>
+        <div class="atm-grain"></div>
+        <div class="atm-glow atm-glow--l"></div>
+        <div class="atm-glow atm-glow--r"></div>
+        <div class="atm-lines"></div>
+      </div>
+
+      <div class="container hero__container">
+        <!-- Left: Content -->
+        <div class="hero__content">
+
+          <div class="hero__eyebrow">
+            <span class="eyebrow__rule" aria-hidden="true"></span>
+            <span class="eyebrow__text">Est. 2015 &nbsp;·&nbsp; San Francisco, CA</span>
+            <span class="eyebrow__rule" aria-hidden="true"></span>
+          </div>
+
+          <h1 id="hero-heading" class="hero__headline">
+            We Elevate Brands<br />
+            to Their<br />
+            <em class="hero__headline--gold">Rightful Place.</em>
+          </h1>
+
+          <p class="hero__subtext">
+            NorthPeak Digital is an elite consultancy reserved for brands that refuse to be ordinary. We do not serve every client — only those serious about dominance.
+          </p>
+
+          <div class="hero__actions">
+            <a href="#contact" class="btn btn--imperial btn--lg">
+              Request a Consultation
+            </a>
+            <a href="#results" class="btn btn--ghost-gold btn--lg">
+              View Our Work
+            </a>
+          </div>
+
+          <!-- Pedigree row -->
+          <div class="hero__pedigree" role="list" aria-label="Agency credentials">
+            <div class="pedigree-item" role="listitem">
+              <span class="pedigree__value" data-count="2.4" data-suffix="B+">$2.4B+</span>
+              <span class="pedigree__label">Revenue Generated</span>
+            </div>
+            <div class="pedigree__sep" aria-hidden="true"></div>
+            <div class="pedigree-item" role="listitem">
+              <span class="pedigree__value" data-count="120" data-suffix="+">120+</span>
+              <span class="pedigree__label">Elite Clients</span>
+            </div>
+            <div class="pedigree__sep" aria-hidden="true"></div>
+            <div class="pedigree-item" role="listitem">
+              <span class="pedigree__value" data-count="98" data-suffix="%">98%</span>
+              <span class="pedigree__label">Retention Rate</span>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Right: Imperial Performance Terminal -->
+        <div class="hero__terminal-wrap" aria-hidden="true">
+          <div class="hero__terminal">
+            <div class="terminal__header">
+              <div class="terminal__crest">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                  <polygon points="8,1 15,14 1,14" fill="none" stroke="#C9A84C" stroke-width="1" stroke-linejoin="round"/>
+                </svg>
+              </div>
+              <span class="terminal__label">NORTHPEAK · PERFORMANCE REPORT</span>
+              <span class="terminal__status">● LIVE</span>
+            </div>
+
+            <div class="terminal__rule"></div>
+
+            <div class="terminal__metrics">
+              <div class="terminal__metric">
+                <span class="tm__key">REVENUE MTD</span>
+                <span class="tm__value">$84,230</span>
+                <span class="tm__delta tm__delta--up">▲ 34.2%</span>
+              </div>
+              <div class="terminal__metric">
+                <span class="tm__key">CONVERSION RATE</span>
+                <span class="tm__value">6.8%</span>
+                <span class="tm__delta tm__delta--up">▲ 12.1%</span>
+              </div>
+              <div class="terminal__metric">
+                <span class="tm__key">RETURN ON AD SPEND</span>
+                <span class="tm__value">8.4 ×</span>
+                <span class="tm__delta tm__delta--up">▲ 5.7%</span>
+              </div>
+              <div class="terminal__metric">
+                <span class="tm__key">ORGANIC SESSIONS</span>
+                <span class="tm__value">142,890</span>
+                <span class="tm__delta tm__delta--up">▲ 88.3%</span>
+              </div>
+            </div>
+
+            <div class="terminal__rule"></div>
+
+            <!-- Sparkline chart -->
+            <div class="terminal__chart" aria-label="Revenue trend visualization">
+              <div class="tc__bars">
+                <div class="tc__bar" style="--h:38%"></div>
+                <div class="tc__bar" style="--h:52%"></div>
+                <div class="tc__bar" style="--h:44%"></div>
+                <div class="tc__bar" style="--h:65%"></div>
+                <div class="tc__bar" style="--h:58%"></div>
+                <div class="tc__bar" style="--h:71%"></div>
+                <div class="tc__bar" style="--h:62%"></div>
+                <div class="tc__bar" style="--h:84%"></div>
+                <div class="tc__bar" style="--h:79%"></div>
+                <div class="tc__bar active" style="--h:100%"></div>
+              </div>
+              <div class="tc__label">Revenue — Last 10 Months</div>
+            </div>
+
+            <div class="terminal__rule"></div>
+
+            <div class="terminal__footer">
+              <span class="tf__tag">● 7 Active Campaigns</span>
+              <span class="tf__tag">● All KPIs Above Target</span>
+            </div>
+          </div>
+
+          <!-- Subtle glow behind terminal -->
+          <div class="terminal__glow" aria-hidden="true"></div>
+        </div>
+
+      </div>
+
+      <!-- Scroll indicator -->
+      <div class="hero__scroll" aria-hidden="true">
+        <span class="scroll__line"></span>
+        <span class="scroll__label">Scroll</span>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         MARQUEE — Prestigious client industries
+    ============================================================ -->
+    <div class="marquee-strip" aria-hidden="true" role="presentation">
+      <div class="marquee__track">
+        <span class="marquee__item">Private Equity</span>
+        <span class="marquee__dot">◆</span>
+        <span class="marquee__item">Luxury Real Estate</span>
+        <span class="marquee__dot">◆</span>
+        <span class="marquee__item">High-Growth SaaS</span>
+        <span class="marquee__dot">◆</span>
+        <span class="marquee__item">Premium E-Commerce</span>
+        <span class="marquee__dot">◆</span>
+        <span class="marquee__item">Wealth Management</span>
+        <span class="marquee__dot">◆</span>
+        <span class="marquee__item">Legal & Consulting</span>
+        <span class="marquee__dot">◆</span>
+        <span class="marquee__item">Healthcare Innovation</span>
+        <span class="marquee__dot">◆</span>
+        <span class="marquee__item">Global Fintech</span>
+        <span class="marquee__dot">◆</span>
+        <!-- Duplicate for seamless loop -->
+        <span class="marquee__item">Private Equity</span>
+        <span class="marquee__dot">◆</span>
+        <span class="marquee__item">Luxury Real Estate</span>
+        <span class="marquee__dot">◆</span>
+        <span class="marquee__item">High-Growth SaaS</span>
+        <span class="marquee__dot">◆</span>
+        <span class="marquee__item">Premium E-Commerce</span>
+        <span class="marquee__dot">◆</span>
+        <span class="marquee__item">Wealth Management</span>
+        <span class="marquee__dot">◆</span>
+        <span class="marquee__item">Legal & Consulting</span>
+        <span class="marquee__dot">◆</span>
+        <span class="marquee__item">Healthcare Innovation</span>
+        <span class="marquee__dot">◆</span>
+        <span class="marquee__item">Global Fintech</span>
+        <span class="marquee__dot">◆</span>
+      </div>
+    </div>
+
+    <!-- ============================================================
+         SERVICES SECTION
+    ============================================================ -->
+    <section id="services" class="services section" aria-labelledby="services-heading">
+      <div class="container">
+
+        <div class="section__header reveal">
+          <div class="section__ornament" aria-hidden="true">
+            <span class="orn__line"></span>
+            <span class="orn__diamond">◆</span>
+            <span class="orn__line"></span>
+          </div>
+          <p class="section__numeral" aria-hidden="true">I</p>
+          <p class="section__overline">Disciplines of Excellence</p>
+          <h2 id="services-heading" class="section__title">
+            Every Dimension of Your<br />
+            Brand, <em>Mastered</em>
+          </h2>
+          <p class="section__desc">
+            From first impression to market dominance — our disciplines are not services. They are instruments of transformation.
+          </p>
+        </div>
+
+        <!-- Bento-style services grid -->
+        <div class="services__bento reveal-stagger" role="list">
+
+          <!-- Card 1: Wide — Growth Strategy -->
+          <article class="service-card service-card--wide" role="listitem">
+            <div class="sc__numeral" aria-hidden="true">01</div>
+            <div class="sc__content">
+              <h3 class="sc__title">Growth Strategy</h3>
+              <p class="sc__desc">Data-backed roadmaps that identify your highest-leverage growth opportunities, remove bottlenecks, and build a compounding advantage over your competitors.</p>
+            </div>
+            <div class="sc__icon" aria-hidden="true">
+              <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                <path d="M4 24L11 17L16 21L23 12L28 16" stroke="url(#sg1)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                <circle cx="28" cy="16" r="2.5" fill="url(#sg1)"/>
+                <defs><linearGradient id="sg1" x1="4" y1="24" x2="28" y2="12"><stop stop-color="#E8CC7A"/><stop offset="1" stop-color="#C9A84C"/></linearGradient></defs>
+              </svg>
+            </div>
+            <div class="sc__hover-line" aria-hidden="true"></div>
+          </article>
+
+          <!-- Card 2: Standard — Web Design -->
+          <article class="service-card" role="listitem">
+            <div class="sc__numeral" aria-hidden="true">02</div>
+            <div class="sc__content">
+              <h3 class="sc__title">Web Design & Engineering</h3>
+              <p class="sc__desc">Sites built for conversion, performance, and the kind of first impression that earns trust before a single word is read.</p>
+            </div>
+            <div class="sc__icon" aria-hidden="true">
+              <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                <rect x="3" y="6" width="26" height="20" rx="3" stroke="url(#sg2)" stroke-width="1.8"/>
+                <path d="M3 13h26" stroke="url(#sg2)" stroke-width="1.5"/>
+                <path d="M8 18.5h6M8 22h10" stroke="url(#sg2)" stroke-width="1.5" stroke-linecap="round"/>
+                <defs><linearGradient id="sg2" x1="3" y1="6" x2="29" y2="26"><stop stop-color="#E8CC7A"/><stop offset="1" stop-color="#C9A84C"/></linearGradient></defs>
+              </svg>
+            </div>
+            <div class="sc__hover-line" aria-hidden="true"></div>
+          </article>
+
+          <!-- Card 3: Standard — SEO -->
+          <article class="service-card" role="listitem">
+            <div class="sc__numeral" aria-hidden="true">03</div>
+            <div class="sc__content">
+              <h3 class="sc__title">SEO & Content</h3>
+              <p class="sc__desc">Authoritative rankings built through technical excellence and content that earns backlinks, trust, and compounding organic revenue.</p>
+            </div>
+            <div class="sc__icon" aria-hidden="true">
+              <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                <circle cx="16" cy="16" r="11" stroke="url(#sg3)" stroke-width="1.8"/>
+                <path d="M16 5C16 5 11 10 11 16s5 11 5 11M16 5c0 0 5 5 5 11s-5 11-5 11M5 16h22" stroke="url(#sg3)" stroke-width="1.5" stroke-linecap="round"/>
+                <defs><linearGradient id="sg3" x1="5" y1="5" x2="27" y2="27"><stop stop-color="#E8CC7A"/><stop offset="1" stop-color="#C9A84C"/></linearGradient></defs>
+              </svg>
+            </div>
+            <div class="sc__hover-line" aria-hidden="true"></div>
+          </article>
+
+          <!-- Card 4: Standard — Paid Advertising -->
+          <article class="service-card" role="listitem">
+            <div class="sc__numeral" aria-hidden="true">04</div>
+            <div class="sc__content">
+              <h3 class="sc__title">Paid Advertising</h3>
+              <p class="sc__desc">Google, Meta, LinkedIn — every dollar optimised by certified specialists until your ROAS becomes the envy of your industry.</p>
+            </div>
+            <div class="sc__icon" aria-hidden="true">
+              <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                <path d="M6 8h20M6 16h14M6 24h9" stroke="url(#sg4)" stroke-width="1.8" stroke-linecap="round"/>
+                <circle cx="26" cy="24" r="3.5" stroke="url(#sg4)" stroke-width="1.8"/>
+                <defs><linearGradient id="sg4" x1="6" y1="8" x2="29.5" y2="27.5"><stop stop-color="#E8CC7A"/><stop offset="1" stop-color="#C9A84C"/></linearGradient></defs>
+              </svg>
+            </div>
+            <div class="sc__hover-line" aria-hidden="true"></div>
+          </article>
+
+          <!-- Card 5: Wide — Brand Identity -->
+          <article class="service-card service-card--wide" role="listitem">
+            <div class="sc__numeral" aria-hidden="true">05</div>
+            <div class="sc__content">
+              <h3 class="sc__title">Brand Identity & Creative Direction</h3>
+              <p class="sc__desc">Mark systems, visual languages, and brand narratives that command attention, signal premium quality, and endure for decades — not seasons.</p>
+            </div>
+            <div class="sc__icon" aria-hidden="true">
+              <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                <path d="M16 4l3 6 6.5 1-4.7 4.5 1.1 6.5L16 19l-5.9 3 1.1-6.5L6.5 11l6.5-1z" stroke="url(#sg5)" stroke-width="1.8" stroke-linejoin="round"/>
+                <defs><linearGradient id="sg5" x1="6.5" y1="4" x2="25.5" y2="28"><stop stop-color="#E8CC7A"/><stop offset="1" stop-color="#C9A84C"/></linearGradient></defs>
+              </svg>
+            </div>
+            <div class="sc__hover-line" aria-hidden="true"></div>
+          </article>
+
+          <!-- Card 6: Standard — Analytics & CRO -->
+          <article class="service-card" role="listitem">
+            <div class="sc__numeral" aria-hidden="true">06</div>
+            <div class="sc__content">
+              <h3 class="sc__title">Analytics & CRO</h3>
+              <p class="sc__desc">Deep funnel intelligence, systematic A/B testing, and conversion architecture that extracts maximum revenue from existing traffic.</p>
+            </div>
+            <div class="sc__icon" aria-hidden="true">
+              <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                <path d="M5 25V19l6-6 5 5 6-7 5 5v9H5z" stroke="url(#sg6)" stroke-width="1.8" stroke-linejoin="round"/>
+                <path d="M5 25h22" stroke="url(#sg6)" stroke-width="1.5" stroke-linecap="round"/>
+                <defs><linearGradient id="sg6" x1="5" y1="7" x2="27" y2="25"><stop stop-color="#E8CC7A"/><stop offset="1" stop-color="#C9A84C"/></linearGradient></defs>
+              </svg>
+            </div>
+            <div class="sc__hover-line" aria-hidden="true"></div>
+          </article>
+
+        </div><!-- /services__bento -->
+      </div>
+    </section>
+
+    <!-- ============================================================
+         RESULTS / TESTIMONIALS SECTION
+    ============================================================ -->
+    <section id="results" class="results section" aria-labelledby="results-heading">
+      <div class="container">
+
+        <div class="section__header reveal">
+          <div class="section__ornament" aria-hidden="true">
+            <span class="orn__line"></span>
+            <span class="orn__diamond">◆</span>
+            <span class="orn__line"></span>
+          </div>
+          <p class="section__numeral" aria-hidden="true">II</p>
+          <p class="section__overline">A Record of Achievement</p>
+          <h2 id="results-heading" class="section__title">
+            Measured in Revenue.<br /><em>Felt in Market Position.</em>
+          </h2>
+          <p class="section__desc">
+            We do not speak of potential. We present outcomes — audited, measurable, and repeatable.
+          </p>
+        </div>
+
+        <!-- Large metrics row -->
+        <div class="metrics-imperial reveal-stagger" role="list" aria-label="Performance metrics">
+          <div class="mi-card" role="listitem">
+            <span class="mi-card__value">
+              <span class="mi-card__numeral" data-count="312" data-suffix="%">312%</span>
+            </span>
+            <span class="mi-card__label">Avg. Revenue Growth<br />(Year One)</span>
+          </div>
+          <div class="mi-card__divider" aria-hidden="true"></div>
+          <div class="mi-card" role="listitem">
+            <span class="mi-card__value">
+              <span class="mi-card__numeral" data-count="8" data-suffix=".4×">8.4×</span>
+            </span>
+            <span class="mi-card__label">Average Return<br />on Ad Spend</span>
+          </div>
+          <div class="mi-card__divider" aria-hidden="true"></div>
+          <div class="mi-card" role="listitem">
+            <span class="mi-card__value">
+              <span class="mi-card__numeral" data-count="67" data-suffix="%">67%</span>
+            </span>
+            <span class="mi-card__label">Reduction in Cost<br />per Acquisition</span>
+          </div>
+          <div class="mi-card__divider" aria-hidden="true"></div>
+          <div class="mi-card" role="listitem">
+            <span class="mi-card__value">
+              <span class="mi-card__numeral">4.9 ★</span>
+            </span>
+            <span class="mi-card__label">Average Client<br />Satisfaction Score</span>
+          </div>
+        </div>
+
+        <!-- Testimonials — editorial pull-quote layout -->
+        <div class="testimonials-imperial" aria-label="Client testimonials">
+
+          <blockquote class="tq-card">
+            <div class="tq-card__stars" aria-label="Five stars" role="img"><span aria-hidden="true">★★★★★</span></div>
+            <p class="tq-card__quote">"NorthPeak didn't run our campaigns — they rebuilt our entire commercial architecture. Revenue went from $180K to $620K monthly in six months. That is not a case study. That is a transformation."</p>
+            <footer class="tq-card__author">
+              <div class="tq-avatar" aria-hidden="true">JM</div>
+              <div>
+                <cite class="tq-name">James Mercer</cite>
+                <span class="tq-role">Chief Executive, Mercer Commerce Group</span>
+              </div>
+            </footer>
+          </blockquote>
+
+          <blockquote class="tq-card tq-card--featured">
+            <div class="tq-card__ornament" aria-hidden="true">◆</div>
+            <div class="tq-card__stars" aria-label="Five stars" role="img"><span aria-hidden="true">★★★★★</span></div>
+            <p class="tq-card__quote">"Three agencies. Three disappointments. Then NorthPeak. Within eight months our organic traffic had tripled and — more critically — it <em>converts</em>. The finest investment this company has made."</p>
+            <footer class="tq-card__author">
+              <div class="tq-avatar" aria-hidden="true">SR</div>
+              <div>
+                <cite class="tq-name">Sofia Reyes</cite>
+                <span class="tq-role">Founder, Luminary Skin Co.</span>
+              </div>
+            </footer>
+          </blockquote>
+
+          <blockquote class="tq-card">
+            <div class="tq-card__stars" aria-label="Five stars" role="img"><span aria-hidden="true">★★★★★</span></div>
+            <p class="tq-card__quote">"Our website conversion rate moved from 2.1% to 6.8% after their CRO engagement. Cost per acquisition fell 58%. These are not estimates — they are board-level results that changed our trajectory."</p>
+            <footer class="tq-card__author">
+              <div class="tq-avatar" aria-hidden="true">AK</div>
+              <div>
+                <cite class="tq-name">Amir Kasim</cite>
+                <span class="tq-role">Chief Marketing Officer, Vantage SaaS</span>
+              </div>
+            </footer>
+          </blockquote>
+
+        </div>
+
+        <!-- Case study strip -->
+        <div class="cases-strip reveal-stagger" aria-label="Case study highlights">
+          <div class="case-strip__item">
+            <span class="csi__sector">E-Commerce</span>
+            <span class="csi__rule" aria-hidden="true"></span>
+            <span class="csi__result">+422% Revenue, 9 months</span>
+          </div>
+          <div class="case-strip__item">
+            <span class="csi__sector">SaaS</span>
+            <span class="csi__rule" aria-hidden="true"></span>
+            <span class="csi__result">CAC reduced by 61%</span>
+          </div>
+          <div class="case-strip__item">
+            <span class="csi__sector">Real Estate</span>
+            <span class="csi__rule" aria-hidden="true"></span>
+            <span class="csi__result">12× qualified lead volume</span>
+          </div>
+          <div class="case-strip__item">
+            <span class="csi__sector">Health &amp; Wellness</span>
+            <span class="csi__rule" aria-hidden="true"></span>
+            <span class="csi__result">+280% organic sessions</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============================================================
+         PRICING / INVESTMENT SECTION
+    ============================================================ -->
+    <section id="pricing" class="pricing section" aria-labelledby="pricing-heading">
+      <div class="container">
+
+        <div class="section__header reveal">
+          <div class="section__ornament" aria-hidden="true">
+            <span class="orn__line"></span>
+            <span class="orn__diamond">◆</span>
+            <span class="orn__line"></span>
+          </div>
+          <p class="section__numeral" aria-hidden="true">III</p>
+          <p class="section__overline">Transparent Investment</p>
+          <h2 id="pricing-heading" class="section__title">
+            Choose Your<br /><em>Engagement Tier</em>
+          </h2>
+          <p class="section__desc">
+            No hidden retainers. No diluted attention. Every engagement is crafted with the full weight of our expertise.
+          </p>
+        </div>
+
+        <div class="pricing__grid reveal-stagger" role="list">
+
+          <!-- Tier I: Prestige -->
+          <article class="price-card" role="listitem" aria-label="Prestige tier">
+            <div class="price-card__tier-label">TIER I</div>
+            <div class="price-card__header">
+              <h3 class="price-card__name">Prestige</h3>
+              <p class="price-card__tagline">For ambitious brands building their digital foundation.</p>
+            </div>
+            <div class="price-card__price">
+              <span class="pc__currency">$</span>
+              <span class="pc__amount">2,900</span>
+              <span class="pc__period">/ month</span>
+            </div>
+            <div class="price-card__rule" aria-hidden="true"></div>
+            <ul class="price-card__features" aria-label="Prestige tier features">
+              <li class="pcf pcf--yes"><span class="pcf__mark" aria-hidden="true">—</span>Monthly strategy session</li>
+              <li class="pcf pcf--yes"><span class="pcf__mark" aria-hidden="true">—</span>Brand identity audit</li>
+              <li class="pcf pcf--yes"><span class="pcf__mark" aria-hidden="true">—</span>SEO foundation</li>
+              <li class="pcf pcf--yes"><span class="pcf__mark" aria-hidden="true">—</span>Up to 2 paid campaigns</li>
+              <li class="pcf pcf--yes"><span class="pcf__mark" aria-hidden="true">—</span>Monthly performance report</li>
+              <li class="pcf pcf--no"><span class="pcf__mark" aria-hidden="true">—</span>Dedicated strategist</li>
+              <li class="pcf pcf--no"><span class="pcf__mark" aria-hidden="true">—</span>Custom web development</li>
+              <li class="pcf pcf--no"><span class="pcf__mark" aria-hidden="true">—</span>Priority support (24h SLA)</li>
+            </ul>
+            <a href="#contact" class="btn btn--outline-gold btn--full">Begin Engagement</a>
+          </article>
+
+          <!-- Tier II: Imperial (Featured) -->
+          <article class="price-card price-card--imperial" role="listitem" aria-label="Imperial tier — recommended">
+            <div class="price-card__crown" aria-hidden="true">
+              <svg width="20" height="14" viewBox="0 0 20 14" fill="none">
+                <path d="M1 13L4 4L8 9L10 2L12 9L16 4L19 13H1Z" fill="url(#crown-g)" stroke="url(#crown-g)" stroke-width="0.5" stroke-linejoin="round"/>
+                <defs><linearGradient id="crown-g" x1="1" y1="2" x2="19" y2="13"><stop stop-color="#E8CC7A"/><stop offset="1" stop-color="#C9A84C"/></linearGradient></defs>
+              </svg>
+              <span>Most Chosen</span>
+            </div>
+            <div class="price-card__tier-label">TIER II</div>
+            <div class="price-card__header">
+              <h3 class="price-card__name">Imperial</h3>
+              <p class="price-card__tagline">The complete arsenal for brands ready to dominate their market.</p>
+            </div>
+            <div class="price-card__price">
+              <span class="pc__currency">$</span>
+              <span class="pc__amount">6,500</span>
+              <span class="pc__period">/ month</span>
+            </div>
+            <div class="price-card__rule" aria-hidden="true"></div>
+            <ul class="price-card__features" aria-label="Imperial tier features">
+              <li class="pcf pcf--yes"><span class="pcf__mark" aria-hidden="true">—</span>Everything in Prestige</li>
+              <li class="pcf pcf--yes"><span class="pcf__mark" aria-hidden="true">—</span>Dedicated account strategist</li>
+              <li class="pcf pcf--yes"><span class="pcf__mark" aria-hidden="true">—</span>Full SEO + content program</li>
+              <li class="pcf pcf--yes"><span class="pcf__mark" aria-hidden="true">—</span>Up to 8 paid campaigns</li>
+              <li class="pcf pcf--yes"><span class="pcf__mark" aria-hidden="true">—</span>CRO audits &amp; A/B testing</li>
+              <li class="pcf pcf--yes"><span class="pcf__mark" aria-hidden="true">—</span>Custom landing page builds</li>
+              <li class="pcf pcf--yes"><span class="pcf__mark" aria-hidden="true">—</span>Bi-weekly strategy calls</li>
+              <li class="pcf pcf--yes"><span class="pcf__mark" aria-hidden="true">—</span>Priority support — 24h SLA</li>
+            </ul>
+            <a href="#contact" class="btn btn--imperial btn--full">Begin Engagement</a>
+          </article>
+
+          <!-- Tier III: Sovereign -->
+          <article class="price-card" role="listitem" aria-label="Sovereign tier">
+            <div class="price-card__tier-label">TIER III</div>
+            <div class="price-card__header">
+              <h3 class="price-card__name">Sovereign</h3>
+              <p class="price-card__tagline">Bespoke engagements for enterprises with complex ambitions.</p>
+            </div>
+            <div class="price-card__price">
+              <span class="pc__amount pc__amount--bespoke">Bespoke</span>
+            </div>
+            <div class="price-card__rule" aria-hidden="true"></div>
+            <ul class="price-card__features" aria-label="Sovereign tier features">
+              <li class="pcf pcf--yes"><span class="pcf__mark" aria-hidden="true">—</span>Everything in Imperial</li>
+              <li class="pcf pcf--yes"><span class="pcf__mark" aria-hidden="true">—</span>Dedicated cross-functional team</li>
+              <li class="pcf pcf--yes"><span class="pcf__mark" aria-hidden="true">—</span>Full web design &amp; engineering</li>
+              <li class="pcf pcf--yes"><span class="pcf__mark" aria-hidden="true">—</span>Unlimited campaigns</li>
+              <li class="pcf pcf--yes"><span class="pcf__mark" aria-hidden="true">—</span>Executive analytics dashboard</li>
+              <li class="pcf pcf--yes"><span class="pcf__mark" aria-hidden="true">—</span>White-glove onboarding</li>
+              <li class="pcf pcf--yes"><span class="pcf__mark" aria-hidden="true">—</span>Dedicated Slack &amp; 4h SLA</li>
+              <li class="pcf pcf--yes"><span class="pcf__mark" aria-hidden="true">—</span>Quarterly executive briefing</li>
+            </ul>
+            <a href="#contact" class="btn btn--outline-gold btn--full">Request a Proposal</a>
+          </article>
+
+        </div>
+
+        <p class="pricing__note reveal">
+          All engagements begin with a complimentary 30-minute discovery consultation. No obligation. No pressure.
+        </p>
+
+      </div>
+    </section>
+
+    <!-- ============================================================
+         CONTACT SECTION
+    ============================================================ -->
+    <section id="contact" class="contact section" aria-labelledby="contact-heading">
+      <div class="container contact__container">
+
+        <!-- Left column: info -->
+        <div class="contact__info reveal">
+          <div class="section__ornament" aria-hidden="true" style="justify-content:flex-start">
+            <span class="orn__line" style="max-width:48px"></span>
+            <span class="orn__diamond">◆</span>
+          </div>
+          <p class="section__numeral" aria-hidden="true" style="text-align:left">IV</p>
+          <p class="section__overline" style="text-align:left">Begin Your Ascent</p>
+          <h2 id="contact-heading" class="contact__title">
+            Ready to Reach<br /><em class="contact__title--gold">Your Peak?</em>
+          </h2>
+          <p class="contact__body">
+            One of our senior strategists will respond within one business day. No scripts. No templates. A genuine dialogue about your goals, your obstacles, and your timeline.
+          </p>
+
+          <ul class="contact__details" role="list">
+            <li class="contact__detail">
+              <span class="cd__icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 20 20" fill="none"><path d="M2 5l8 6 8-6" stroke="#C9A84C" stroke-width="1.6" stroke-linecap="round"/><rect x="2" y="4" width="16" height="12" rx="2" stroke="#C9A84C" stroke-width="1.6"/></svg>
+              </span>
+              <span>hello@northpeakdigital.com</span>
+            </li>
+            <li class="contact__detail">
+              <span class="cd__icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 20 20" fill="none"><path d="M4 2h4l1.5 3.5L8 7s1 2 5 5l1.5-1.5L18 12v4c0 1-1 2-2 2C5 18 2 5 2 4c0-1 1-2 2-2z" stroke="#C9A84C" stroke-width="1.6" stroke-linejoin="round"/></svg>
+              </span>
+              <span>+1 (415) 900 0123</span>
+            </li>
+            <li class="contact__detail">
+              <span class="cd__icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 20 20" fill="none"><circle cx="10" cy="9" r="3" stroke="#C9A84C" stroke-width="1.6"/><path d="M10 2C6.7 2 4 4.7 4 8c0 4.9 6 10 6 10s6-5.1 6-10c0-3.3-2.7-6-6-6z" stroke="#C9A84C" stroke-width="1.6"/></svg>
+              </span>
+              <span>548 Market Street, San Francisco</span>
+            </li>
+          </ul>
+
+          <!-- Awards strip -->
+          <div class="contact__awards" aria-label="Industry recognition">
+            <div class="award-badge">
+              <span class="award-badge__year">2024</span>
+              <span class="award-badge__title">Agency of the Year</span>
+              <span class="award-badge__org">Awwwards</span>
+            </div>
+            <div class="award-badge">
+              <span class="award-badge__year">2023</span>
+              <span class="award-badge__title">Excellence in CRO</span>
+              <span class="award-badge__org">MarTech Alliance</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right column: form -->
+        <div class="contact__form-wrap reveal">
+          <form id="contact-form" class="contact-form" novalidate aria-label="Contact form">
+
+            <div class="cf__row cf__row--split">
+              <div class="cf__group">
+                <label class="cf__label" for="field-name">Full Name <span class="cf__required" aria-hidden="true">*</span></label>
+                <input type="text" id="field-name" name="name" class="cf__input" placeholder="Jane Smith" autocomplete="name" required aria-required="true" aria-describedby="err-name" />
+                <span class="cf__error" id="err-name" role="alert" aria-live="polite"></span>
+              </div>
+              <div class="cf__group">
+                <label class="cf__label" for="field-company">Company</label>
+                <input type="text" id="field-company" name="company" class="cf__input" placeholder="Acme Global" autocomplete="organization" />
+              </div>
+            </div>
+
+            <div class="cf__group">
+              <label class="cf__label" for="field-email">Email Address <span class="cf__required" aria-hidden="true">*</span></label>
+              <input type="email" id="field-email" name="email" class="cf__input" placeholder="jane@acme.com" autocomplete="email" required aria-required="true" aria-describedby="err-email" />
+              <span class="cf__error" id="err-email" role="alert" aria-live="polite"></span>
+            </div>
+
+            <div class="cf__group">
+              <label class="cf__label" for="field-service">Service of Interest</label>
+              <select id="field-service" name="service" class="cf__input cf__select">
+                <option value="" disabled selected>Select a discipline…</option>
+                <option value="growth">Growth Strategy</option>
+                <option value="web">Web Design &amp; Engineering</option>
+                <option value="seo">SEO &amp; Content</option>
+                <option value="ads">Paid Advertising</option>
+                <option value="brand">Brand Identity &amp; Creative Direction</option>
+                <option value="cro">Analytics &amp; CRO</option>
+                <option value="multiple">Multiple Disciplines</option>
+              </select>
+            </div>
+
+            <div class="cf__group">
+              <label class="cf__label" for="field-message">Project Overview <span class="cf__required" aria-hidden="true">*</span></label>
+              <textarea id="field-message" name="message" class="cf__input cf__textarea" placeholder="Share your goals, current challenges, and ideal timeline…" rows="5" required aria-required="true" aria-describedby="err-message"></textarea>
+              <span class="cf__error" id="err-message" role="alert" aria-live="polite"></span>
+            </div>
+
+            <button type="submit" class="btn btn--imperial btn--full btn--lg" id="form-submit">
+              <span class="btn__label">Send Message</span>
+              <span class="btn__arrow" aria-hidden="true">→</span>
+            </button>
+
+            <!-- Success state -->
+            <div class="cf__success" id="form-success" role="status" aria-live="polite" aria-hidden="true">
+              <span class="cfs__icon" aria-hidden="true">◆</span>
+              <strong>Message received.</strong>
+              <p>A senior strategist will be in touch within one business day.</p>
+            </div>
+
+          </form>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================================================
+       FOOTER
+  ============================================================ -->
+  <footer class="site-footer" role="contentinfo">
+
+    <div class="footer__top">
+      <div class="container footer__top-inner">
+        <div class="footer__brand">
+          <a href="#hero" class="nav__logo footer__logo" aria-label="NorthPeak Digital — home">
+            <span class="logo-crest" aria-hidden="true">
+              <svg width="30" height="30" viewBox="0 0 36 36" fill="none">
+                <polygon points="18,3 33,31 3,31" fill="none" stroke="url(#f-crest)" stroke-width="1.5" stroke-linejoin="round"/>
+                <line x1="18" y1="3" x2="18" y2="31" stroke="url(#f-crest)" stroke-width="0.8" opacity="0.5"/>
+                <defs>
+                  <linearGradient id="f-crest" x1="3" y1="3" x2="33" y2="31" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#E8CC7A"/>
+                    <stop offset="100%" stop-color="#C9A84C"/>
+                  </linearGradient>
+                </defs>
+              </svg>
+            </span>
+            <div class="logo-wordmark">
+              <span class="logo-name">NorthPeak</span>
+              <span class="logo-descriptor">Digital</span>
+            </div>
+          </a>
+          <p class="footer__tagline">Excellence Without Compromise.</p>
+          <p class="footer__est">Est. 2015 &nbsp;·&nbsp; San Francisco, CA</p>
+        </div>
+
+        <nav class="footer__nav" aria-label="Footer navigation">
+          <div class="footer__col">
+            <h4 class="footer__col-title">Disciplines</h4>
+            <ul role="list">
+              <li><a href="#services" class="footer__link">Growth Strategy</a></li>
+              <li><a href="#services" class="footer__link">Web Design &amp; Engineering</a></li>
+              <li><a href="#services" class="footer__link">SEO &amp; Content</a></li>
+              <li><a href="#services" class="footer__link">Paid Advertising</a></li>
+              <li><a href="#services" class="footer__link">Brand Identity</a></li>
+              <li><a href="#services" class="footer__link">Analytics &amp; CRO</a></li>
+            </ul>
+          </div>
+          <div class="footer__col">
+            <h4 class="footer__col-title">Firm</h4>
+            <ul role="list">
+              <li><a href="#results" class="footer__link">Case Studies</a></li>
+              <li><a href="#pricing" class="footer__link">Investment Tiers</a></li>
+              <li><a href="#contact" class="footer__link">Contact</a></li>
+            </ul>
+          </div>
+          <div class="footer__col">
+            <h4 class="footer__col-title">Elsewhere</h4>
+            <ul role="list">
+              <li><a href="https://linkedin.com" rel="noopener noreferrer" target="_blank" class="footer__link">LinkedIn</a></li>
+              <li><a href="https://twitter.com" rel="noopener noreferrer" target="_blank" class="footer__link">X (Twitter)</a></li>
+              <li><a href="https://instagram.com" rel="noopener noreferrer" target="_blank" class="footer__link">Instagram</a></li>
+            </ul>
+          </div>
+        </nav>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <div class="container footer__bottom-inner">
+        <p class="footer__copy">&copy; 2025 NorthPeak Digital. All rights reserved.</p>
+        <!-- Required credit line -->
+        <p class="footer__credit">
+          Built for <a href="https://digitalheroesco.com" target="_blank" rel="noopener noreferrer" class="footer__credit-link">Digital Heroes Training Task</a>
+        </p>
+      </div>
+    </div>
+
+  </footer>
+
+  <script src="main.js" defer></script>
+</body>
+</html>
